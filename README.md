@@ -10,7 +10,7 @@
 
 #
 
-<h3 align="left">GitHub Stats</h3>
+<h3 align="left">GitHub Stats:</h3>
 <p>
   <img 
     align="left" 
@@ -35,14 +35,14 @@
 <br/>
 <br/>
 
+
 #
 
-<h3 align="left">Minha Stack</h3>
+<h3 align="left">My Stacks:</h3>
   <div align="left">
   <img align="center" alt="HTML5" height="48" width="41" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
   <img align="center" alt="CSS3" height="48" width="41" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
   <img align="center" alt="JavaScript" height="45" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-  <img align="center" alt="Jquery" height="48" width="43" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-plain-wordmark.svg" />
   <img align="center" alt="Angular" height="42" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-plain.svg" />
   <img align="center" alt="Java" height="55" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
   <img align = "center" alt="Spring" width="43" height="43" src="https://devkico.itexto.com.br/wp-content/uploads/2014/08/spring-boot-project-logo.png"/> 
@@ -52,8 +52,6 @@
   <img align="center" alt="PostgreSQL" height="42" width="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-plain.svg">
   <img align="center" alt="Oracle" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg">  
   <img align="center" alt="SqlServer" height="42" width="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg">
-  <img align = "center" alt="Postman" width="38" height="38" src="https://i.imgur.com/WVuA8RH.png"/>
-  <img align = "center" alt="Swagger" width="49" height="39" src="https://phauer.com/blog/2015/0728-enriching-restful-services-swagger/swagger-logo-300x239.png"/>
   <img align = "center" alt="Tomcat" width="55" height="68" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tomcat/tomcat-original.svg"/>
   <img align = "center" alt="Git" width="39" height="39" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"/>
   <img align = "center" alt="Docker" width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain.svg"/>
@@ -63,7 +61,7 @@
 
 #
 
-<h3 align="left">Contatos</h3>
+<h3 align="left">Contacts:</h3>
 <div> 
   <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-dos-anjos-8725bb210/?trk=opento_sprofile_topcard" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
   <a href = "mailto:jpdal98@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
